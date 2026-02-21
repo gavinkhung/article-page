@@ -28,6 +28,10 @@ jobs:
       - uses: actions/checkout@v3
       - name: Setup Pages
         uses: actions/configure-pages@v3
+        with:
+          # Try to enable Pages for the repo if not already enabled.
+          # If this still fails, go to repo Settings → Pages → set Source to "GitHub Actions".
+          enablement: true
       - uses: actions/setup-node@v3
         with:
           node-version: 18.x
